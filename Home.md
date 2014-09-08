@@ -1,1 +1,1 @@
-Welcome to the CocoaScript wiki!
+## WOW, someone just forget to lock the wiki.
