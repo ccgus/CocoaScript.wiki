@@ -1,1 +1,1 @@
-## WOW, someone just forget to lock the wiki.
+## WOW, someone just forgot to lock the wiki.
